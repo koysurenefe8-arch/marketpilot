@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Compare crypto, stock, ETF and forex trading platforms. Explore investing guides and practical finance calculators with MarketPilot.">
+  <meta name="theme-color" content="#0b1220">
+  <title>MarketPilot — Compare Trading Platforms & Explore Markets</title>
+  <style>
+    :root{--bg:#0b1220;--panel:#111c2e;--panel2:#152238;--line:#26364d;--text:#eef4ff;--muted:#a6b4c8;--green:#63e6be;--blue:#79a9ff;--gold:#ffd479;--radius:18px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% -10%,#1b3150 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}.topbar{border-bottom:1px solid #ffffff12;background:#0b1220dd;position:sticky;top:0;z-index:5;backdrop-filter:blur(16px)}.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:1.28rem;font-weight:850;letter-spacing:-.7px}.brand span{color:var(--green)}.links{display:flex;gap:25px;color:var(--muted);font-size:.92rem}.links a:hover{color:var(--green)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border-radius:12px;background:var(--green);color:#082019;font-weight:800;border:0;cursor:pointer}.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:8px 11px;border-radius:10px}
+    .hero{padding:82px 0 58px;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}.eyebrow{display:inline-flex;gap:8px;align-items:center;color:var(--green);font-size:.78rem;font-weight:800;letter-spacing:1.4px;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 14px var(--green)}h1{font-size:clamp(2.6rem,6vw,4.7rem);line-height:1.04;letter-spacing:-2.8px;margin:18px 0}.gradient{background:linear-gradient(90deg,var(--green),#8eb7ff);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{font-size:1.1rem;color:var(--muted);max-width:620px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.btn.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}.trust{font-size:.8rem;color:#8292aa;margin-top:18px}.market-card{padding:25px;border:1px solid #ffffff17;border-radius:24px;background:linear-gradient(145deg,#17263c,#101a2a);box-shadow:0 28px 80px #0005}.card-head{display:flex;justify-content:space-between;color:var(--muted);font-size:.85rem}.market-row{display:flex;align-items:center;justify-content:space-between;padding:17px 0;border-bottom:1px solid #ffffff12}.market-row:last-child{border:0}.coin{display:flex;align-items:center;gap:12px;font-weight:750}.symbol{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:#263a53;color:var(--green);font-weight:900}.tag{font-size:.75rem;color:var(--gold);background:#ffd47918;padding:5px 9px;border-radius:20px}
+    section{padding:55px 0}.section-head{display:flex;justify-content:space-between;gap:20px;align-items:end;margin-bottom:25px}.section-head h2{font-size:clamp(1.7rem,3vw,2.4rem);letter-spacing:-1px;margin:5px 0}.section-head p{color:var(--muted);margin:0;max-width:570px}.kicker{color:var(--green);font-size:.76rem;text-transform:uppercase;letter-spacing:1.5px;font-weight:800}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.tile,.tool,.compare,.article{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:23px}.tile .icon{font-size:1.7rem}.tile h3,.tool h3,.article h3{margin:12px 0 6px}.tile p,.tool p,.article p{color:var(--muted);margin:0}.tile a{display:inline-block;margin-top:17px;color:var(--green);font-weight:750}.compare{padding:0;overflow:hidden}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:650px}th,td{text-align:left;padding:17px 20px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.8px;background:#ffffff05}td{font-size:.93rem}.status{color:var(--gold);font-size:.82rem}.note{font-size:.8rem;color:var(--muted);padding:14px 20px;margin:0}
+    .tools{display:grid;grid-template-columns:1fr 1fr;gap:16px}.tool label{display:block;color:var(--muted);font-size:.85rem;margin:14px 0 6px}.tool input,.tool select{width:100%;padding:12px 13px;background:#0b1525;border:1px solid var(--line);border-radius:10px;color:var(--text);font:inherit}.result{margin-top:14px;padding:13px;border-radius:11px;background:#63e6be12;color:var(--green);font-weight:800}.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.article small{color:var(--green);font-weight:800;text-transform:uppercase;letter-spacing:1px}
+    .disclosure{border:1px solid #8e7541;background:#ffd4790c;border-radius:14px;padding:17px;color:#d9cba9;font-size:.86rem}.footer{border-top:1px solid var(--line);padding:35px 0 45px;color:var(--muted);font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footlinks{display:flex;gap:18px;flex-wrap:wrap}.foot a:hover{color:var(--green)}.legal{max-width:850px;margin-top:22px;font-size:.78rem;color:#8190a6}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:55px}.grid,.articles{grid-template-columns:1fr 1fr}.links{display:none;position:absolute;top:74px;left:0;right:0;background:#0d1728;padding:20px 4%;flex-direction:column;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.nav-cta{display:none}}
+    @media(max-width:560px){.grid,.articles,.tools{grid-template-columns:1fr}.section-head{display:block}.hero{gap:28px}h1{letter-spacing:-1.7px}.market-card{padding:18px}}
+  </style>
+</head>
+<body>
+<header class="topbar"><div class="wrap nav">
+  <a class="brand" href="#">Market<span>Pilot</span></a>
+  <nav class="links" id="navlinks"><a href="#markets">Markets</a><a href="#compare">Compare</a><a href="#calculators">Calculators</a><a href="#learn">Learn</a><a href="#about">About</a></nav>
+  <a class="nav-cta" href="#compare">Explore platforms</a><button class="menu" id="menuBtn" aria-label="Open menu">☰</button>
+</div></header>
+<main>
+  <div class="wrap hero">
+    <div><div class="eyebrow"><span class="dot"></span> Clearer choices. Smarter research.</div>
+      <h1>Find your next move in the <span class="gradient">markets.</span></h1>
+      <p class="lead">Compare trading platforms, understand the costs and build your market knowledge — all in one independent research hub.</p>
+      <div class="actions"><a class="btn" href="#markets">Explore markets <span aria-hidden="true">→</span></a><a class="btn secondary" href="#calculators">Try calculators</a></div>
+      <p class="trust">Educational information only. No account handling, order execution or custody of customer funds.</p>
+    </div>
+    <div class="market-card"><div class="card-head"><span>Explore asset classes</span><span class="tag">Research hub</span></div>
+      <div class="market-row"><div class="coin"><span class="symbol">₿</span><span>Cryptocurrency</span></div><span class="tag">Digital assets</span></div>
+      <div class="market-row"><div class="coin"><span class="symbol">↗</span><span>Stocks & ETFs</span></div><span class="tag">Equities</span></div>
+      <div class="market-row"><div class="coin"><span class="symbol">⇄</span><span>Forex</span></div><span class="tag">Currencies</span></div>
+      <div class="market-row"><div class="coin"><span class="symbol">%</span><span>Trading costs</span></div><span class="tag">Calculators</span></div>
+    </div>
+  </div>
+
+  <section id="markets"><div class="wrap">
+    <div class="section-head"><div><div class="kicker">Choose a market</div><h2>Explore by asset class</h2></div><p>Start with the market you want to understand. We’ll add researched guides and eligible platform comparisons as the site develops.</p></div>
+    <div class="grid">
+      <article class="tile"><div class="icon">₿</div><h3>Crypto</h3><p>Learn about digital assets, exchange fees, custody models and the risks of crypto trading.</p><a href="#learn">Explore crypto guides →</a></article>
+      <article class="tile"><div class="icon">📈</div><h3>Stocks & ETFs</h3><p>Understand shares, exchange-traded funds, order types and the costs of investing.</p><a href="#learn">Explore investing guides →</a></article>
+      <article class="tile"><div class="icon">💱</div><h3>Forex</h3><p>Learn how currency markets work, including spreads, leverage and counterparty risk.</p><a href="#learn">Explore forex guides →</a></article>
+    </div>
+  </div></section>
+
+  <section id="compare"><div class="wrap">
+    <div class="section-head"><div><div class="kicker">Research before you choose</div><h2>Platform comparison</h2></div><p>We are preparing independently researched comparisons. No provider is currently endorsed or available through this page.</p></div>
+    <div class="compare"><div class="table-wrap"><table><thead><tr><th>What to compare</th><th>Crypto platforms</th><th>Stock & ETF brokers</th><th>Forex providers</th></tr></thead><tbody>
+      <tr><td>Regulatory status</td><td>Check local authorisation</td><td>Check investment permissions</td><td>Check local authorisation</td></tr>
+      <tr><td>Main costs</td><td>Trading and withdrawal fees</td><td>Order, custody and FX fees</td><td>Spread, commission and overnight fees</td></tr>
+      <tr><td>Key risks</td><td>Volatility and custody</td><td>Market and issuer risk</td><td>Leverage and counterparty risk</td></tr>
+      <tr><td>Availability</td><td>Depends on residence</td><td>Depends on residence</td><td>Depends on residence</td></tr>
+    </tbody></table></div><p class="note">This is a research checklist, not a ranking or recommendation. Provider details will be added only after verification.</p></div>
+  </div></section>
+
+  <section id="calculators"><div class="wrap">
+    <div class="section-head"><div><div class="kicker">Plan with numbers</div><h2>Simple finance calculators</h2></div><p>Illustrative calculations to help understand fees and compounding. They do not predict returns.</p></div>
+    <div class="tools">
+      <div class="tool"><h3>Trading fee calculator</h3><p>Estimate a fee using a hypothetical fee rate.</p><label for="amount">Trade amount (€)</label><input id="amount" type="number" min="0" step="0.01" value="1000"><label for="fee">Fee rate (%)</label><input id="fee" type="number" min="0" step="0.01" value="0.2"><div class="result" id="feeResult" aria-live="polite">Estimated fee: €2.00</div></div>
+      <div class="tool"><h3>Compound growth calculator</h3><p>Explore a hypothetical balance with regular annual compounding.</p><label for="principal">Starting amount (€)</label><input id="principal" type="number" min="0" value="1000"><label for="rate">Assumed annual rate (%)</label><input id="rate" type="number" step="0.1" value="5"><label for="years">Years</label><input id="years" type="number" min="1" max="60" value="10"><div class="result" id="growthResult" aria-live="polite">Illustrative future value: €1,628.89</div></div>
+    </div>
+  </div></section>
+
+  <section id="learn"><div class="wrap"><div class="section-head"><div><div class="kicker">Build your knowledge</div><h2>Guides coming into focus</h2></div><p>Our next step is to publish original, carefully checked educational articles for each market.</p></div>
+    <div class="articles"><article class="article"><small>Crypto basics</small><h3>How to evaluate a crypto platform</h3><p>Review authorisation, custody, fees, withdrawals and security before opening an account.</p></article><article class="article"><small>Investing basics</small><h3>Stocks and ETFs: what’s the difference?</h3><p>Learn the basic structure, diversification considerations and common costs.</p></article><article class="article"><small>Forex basics</small><h3>Understanding spreads and leverage</h3><p>See how transaction costs and leverage can affect both gains and losses.</p></article></div>
+  </div></section>
+
+  <section id="about"><div class="wrap"><div class="section-head"><div><div class="kicker">About MarketPilot</div><h2>Research first. Decisions are yours.</h2></div></div><p class="lead">MarketPilot is being built as an educational financial-market research and comparison website. Our goal is to explain product features, costs and risks in clear language so readers can conduct their own research.</p>
+    <div class="disclosure"><strong>Affiliate disclosure:</strong> Some links on this website may become affiliate links. If that happens, MarketPilot may receive compensation when a visitor uses a partner link. Any commercial relationship will be clearly identified. Compensation will not guarantee a positive review or determine whether a provider is included.</div>
+  </div></section>
+</main>
+<footer class="footer"><div class="wrap"><div class="foot"><a class="brand" href="#">Market<span>Pilot</span></a><div class="footlinks"><a href="#about">About</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="contact.html">Contact</a><a href="affiliate-disclosure.html">Affiliate Disclosure</a></div></div>
+  <p class="legal">MarketPilot provides general educational information, not investment, legal or tax advice. Financial products involve risk, including the possible loss of capital. Leveraged products such as CFDs and forex can result in rapid losses. Check the relevant provider’s regulatory status and product documentation in your country before making decisions. No live market data or trading services are provided on this page.</p>
+  <p>© <span id="year"></span> MarketPilot. All rights reserved.</p>
+</div></footer>
+<script>
+  const money = n => new Intl.NumberFormat('en-IE',{style:'currency',currency:'EUR'}).format(Number.isFinite(n)?n:0);
+  function updateFee(){const a=Math.max(0,Number(document.getElementById('amount').value)||0);const f=Math.max(0,Number(document.getElementById('fee').value)||0);document.getElementById('feeResult').textContent='Estimated fee: '+money(a*f/100);}
+  function updateGrowth(){const p=Math.max(0,Number(document.getElementById('principal').value)||0);const r=Number(document.getElementById('rate').value)||0;const y=Math.min(60,Math.max(1,Number(document.getElementById('years').value)||1));const v=p*Math.pow(1+r/100,y);document.getElementById('growthResult').textContent='Illustrative future value: '+money(v);}
+  ['amount','fee'].forEach(id=>document.getElementById(id).addEventListener('input',updateFee));
+  ['principal','rate','years'].forEach(id=>document.getElementById(id).addEventListener('input',updateGrowth));
+  document.getElementById('year').textContent=new Date().getFullYear();
+  document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('navlinks').classList.toggle('open'));
+</script>
+</body>
+</html>
